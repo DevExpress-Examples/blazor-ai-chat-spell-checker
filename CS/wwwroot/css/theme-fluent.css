@@ -8,7 +8,7 @@
 }
 
 .text-danger {
-    color: var(--dxds-color-surface-danger-default-rest);
+    color: var(--dxds-color-bg-danger);
 }
 
 .p-4 {
